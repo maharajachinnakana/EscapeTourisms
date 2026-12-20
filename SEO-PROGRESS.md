@@ -1,0 +1,16 @@
+# SEO audit progress (resume here, do not restart)
+
+Last updated: 2026-12-20
+
+## Done
+- [x] Local crawl of all 102 pages: titles, meta descriptions, H1, canonical, JSON-LD validity, sitemap coverage, orphan pages, broken internal links, missing files, alt text.
+  - Result: no broken links, no orphans, sitemap matches all 102 pages, no duplicate titles/descriptions, JSON-LD parses everywhere.
+  - Fixed: missing meta description on `/` and `/kerala-taxi-package/`.
+- [x] Google Ads: S3 drop campaign (Munnar location), 3 ad groups with page-matched landing pages.
+
+## Pending (in order)
+- [ ] Image width/height attributes missing on ~257 images (CLS). Needs a visual test first; some CSS has no `height:auto`.
+- [ ] `/munnar-distance-chart/` title is 68 chars (limit ~60-65).
+- [ ] Live checks (needs escapetourisms.com reachable): robots.txt, sitemap resubmit in Search Console, Core Web Vitals, indexing status.
+- [ ] GEO/AI: llms.txt review, FAQ schema coverage on newest pages.
+- [ ] Owner actions: GBP cover photo, reviews outreach, extra-bed charge, jeep fare confirmation.
