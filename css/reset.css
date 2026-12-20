@@ -62,3 +62,8 @@ img {
     display: block;
 
 }
+
+/* Keeps aspect ratio when images carry width/height attributes (prevents layout shift) */
+:where(img[width][height]) {
+    height: auto;
+}

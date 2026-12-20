@@ -10,8 +10,9 @@ Last updated: 2026-12-20
 
 - [x] Distance chart title shortened; llms.txt now lists route/jeep pages that were missing; robots.txt, breadcrumb and FAQ schema coverage checked (only privacy/terms lack them, correct).
 
+- [x] Added width/height to 179 images (layout shift fix) plus `:where(img[width][height]){height:auto}` in css/reset.css; before/after screenshots on 5 pages match. 78 images left without dims (external, missing, or unreadable files).
+
 ## Pending (in order)
-- [ ] Image width/height attributes missing on ~257 images (CLS). Needs a visual test first; some CSS has no `height:auto`.
 - [ ] Live checks (needs escapetourisms.com reachable): robots.txt, sitemap resubmit in Search Console, Core Web Vitals, indexing status.
 - [ ] GEO/AI: llms.txt review, FAQ schema coverage on newest pages.
 - [ ] Owner actions: GBP cover photo, reviews outreach, extra-bed charge, jeep fare confirmation.
