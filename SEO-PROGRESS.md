@@ -8,9 +8,10 @@ Last updated: 2026-12-20
   - Meta descriptions exist on all pages (two were multi-line tags my first check missed; no change needed).
 - [x] Google Ads: S3 drop campaign (Munnar location), 3 ad groups with page-matched landing pages.
 
+- [x] Distance chart title shortened; llms.txt now lists route/jeep pages that were missing; robots.txt, breadcrumb and FAQ schema coverage checked (only privacy/terms lack them, correct).
+
 ## Pending (in order)
 - [ ] Image width/height attributes missing on ~257 images (CLS). Needs a visual test first; some CSS has no `height:auto`.
-- [ ] `/munnar-distance-chart/` title is 68 chars (limit ~60-65).
 - [ ] Live checks (needs escapetourisms.com reachable): robots.txt, sitemap resubmit in Search Console, Core Web Vitals, indexing status.
 - [ ] GEO/AI: llms.txt review, FAQ schema coverage on newest pages.
 - [ ] Owner actions: GBP cover photo, reviews outreach, extra-bed charge, jeep fare confirmation.
