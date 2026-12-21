@@ -12,7 +12,9 @@ Last updated: 2026-12-20
 
 - [x] Added width/height to 179 images (layout shift fix) plus `:where(img[width][height]){height:auto}` in css/reset.css; before/after screenshots on 5 pages match. 78 images left without dims (external, missing, or unreadable files).
 
+- [x] `/one-way-taxi-from-munnar/` (drop ad landing page): 5 new FAQs with HTML and FAQPage schema, Aluva/Ernakulam route card.
+
 ## Pending (in order)
 - [ ] Live checks (needs escapetourisms.com reachable): robots.txt, sitemap resubmit in Search Console, Core Web Vitals, indexing status.
-- [ ] GEO/AI: llms.txt review, FAQ schema coverage on newest pages.
+- [ ] Strengthen `/kerala-tour-packages/` FAQs/content (1273 words, 6 FAQs), same style as one-way page. All other pages have 1,000+ words and 6+ FAQs.
 - [ ] Owner actions: GBP cover photo, reviews outreach, extra-bed charge, jeep fare confirmation.
