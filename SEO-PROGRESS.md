@@ -19,3 +19,13 @@ Last updated: 2026-12-20
 ## Pending (in order)
 - [ ] Live checks (needs escapetourisms.com reachable): robots.txt, sitemap resubmit in Search Console, Core Web Vitals, indexing status.
 - [ ] Owner actions: GBP cover photo, reviews outreach, extra-bed charge, jeep fare confirmation.
+
+## Deep audit (started 2026-12-21) — stages, resume at first unchecked
+- [x] A. Schema: types per page, required fields, price/phone/address consistency
+- [x] B. NAP and contact consistency across pages (phone, WhatsApp, address)
+- [x] C. hreflang / language pages (ta, ml, hi)
+- [x] D. vercel.json: redirects, headers, caching, trailing slash, security headers
+- [x] E. Internal linking: depth, anchors, cannibalisation (similar titles/H1)
+- [x] F. GEO/AI: crawler rules, llms-full.txt freshness, answer-first intros
+- [ ] G. Fix everything found, commit, final report
+Findings are saved in DEEP-AUDIT.md
