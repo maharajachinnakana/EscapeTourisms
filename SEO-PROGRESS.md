@@ -14,7 +14,8 @@ Last updated: 2026-12-20
 
 - [x] `/one-way-taxi-from-munnar/` (drop ad landing page): 5 new FAQs with HTML and FAQPage schema, Aluva/Ernakulam route card.
 
+- [x] `/kerala-tour-packages/`: new Fares section (₹2,500/day Kerala taxi package, 2/3/4 day plans from ₹4,300) + 5 FAQs with schema.
+
 ## Pending (in order)
 - [ ] Live checks (needs escapetourisms.com reachable): robots.txt, sitemap resubmit in Search Console, Core Web Vitals, indexing status.
-- [ ] Strengthen `/kerala-tour-packages/` FAQs/content (1273 words, 6 FAQs), same style as one-way page. All other pages have 1,000+ words and 6+ FAQs.
 - [ ] Owner actions: GBP cover photo, reviews outreach, extra-bed charge, jeep fare confirmation.
