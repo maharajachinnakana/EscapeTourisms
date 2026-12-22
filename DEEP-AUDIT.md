@@ -29,3 +29,5 @@
 - Production homepage's visible Kerala taxi package panel had outdated prices despite structured data being correct. Corrected to Etios ₹2,500; Ertiga ₹2,700; Jeep ₹2,700; Innova ₹2,800; Innova Crysta ₹3,000; Traveller ₹4,000; Urbania ₹5,000 per vehicle/day for 5+ day trips. Includes 100 km/day; extra distance ₹18/km. Traveller and Urbania are shown separately.
 - Added 5+ day eligibility and separate quote language for 1–4 day trips to homepage and `llms-full.txt`.
 - Removed homepage's unverified "Neelakurinji is blooming right now" message.
+
+- Homepage quick-answer FAQ and its structured-data answer now explicitly state that the 100 km/day and ₹18/km terms apply to 5+ day trips only; shorter trips need a separate quote.
