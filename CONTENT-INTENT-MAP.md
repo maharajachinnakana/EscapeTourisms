@@ -67,3 +67,16 @@ NOT built (no verified data / needs owner terms): Chennai, Kanyakumari, Anachal 
 
 ## Added 2026-11-03 (DONE)
 munnar-distance-chart, munnar-fare-calculator (JS), munnar-2-3-4-day-taxi-packages, innova-vs-ertiga-munnar, kolukkumalai-vs-top-station-sunrise, munnar-taxi-vs-jeep, ta/ml/hi munnar-taxi (hreflang with /munnar-sightseeing/). js/track.js = WhatsApp/call/email click events (dataLayer + gtag).
+
+
+## Additional commercial-intent pages verified — 2026-12-22
+| Page | Primary intent |
+|---|---|
+| /munnar-sightseeing/adventures/ | Munnar adventure activities and taxi/transfer planning |
+| /munnar-sightseeing/cochin-direction/ | Munnar to Kochi/Cochin sightseeing taxi route |
+| /munnar-sightseeing/coimbatore-chinnar-route/ | Munnar to Coimbatore/Chinnar sightseeing taxi route |
+| /munnar-early-morning-tour-package/ | Early-morning Munnar private taxi sightseeing package |
+| /eravikulam-tea-museum-lakkam-package/ | Eravikulam, Tea Museum and Lakkam combined private taxi route |
+| /chinnakanal-suryanelli-sightseeing-packages/ | Chinnakanal and Suryanelli local sightseeing taxi packages |
+
+Commercial inventory total for this pass: 78 URLs. These pages were added because their primary intent is booking or a service enquiry, not general inspiration content.
