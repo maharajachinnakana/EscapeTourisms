@@ -55,3 +55,5 @@ Findings are saved in DEEP-AUDIT.md
 - [x] Shortened the Thekkady sightseeing route meta description from 194 to 141 characters across meta, Open Graph, Twitter and structured page description after the second live crawl flagged it.
 
 - [x] Synced the Kerala taxi package page's four visible FAQs with FAQPage JSON-LD, removed three schema-only FAQs that were not shown on the page, and clarified 5+ day eligibility and 1–4 day quote rules.
+
+- [x] Commercial intent pass: removed the out-of-season "Neelakurinji is blooming right now" banner from the Kerala taxi package page; made car-rental quick answer and FAQ explicitly distinguish 5+ day package rates from 1–4 day quotes; refocused Munnar Taxi Rates metadata on local per-day taxi fare intent; clarified Urbania local sightseeing fare vs multi-day package quotation on Tempo Traveller page.
