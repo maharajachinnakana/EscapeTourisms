@@ -1,6 +1,6 @@
 # SEO audit progress (resume here, do not restart)
 
-Last updated: 2026-12-20
+Last updated: 2026-12-22
 
 ## Done
 - [x] Local crawl of all 102 pages: titles, meta descriptions, H1, canonical, JSON-LD validity, sitemap coverage, orphan pages, broken internal links, missing files, alt text.
@@ -29,3 +29,18 @@ Last updated: 2026-12-20
 - [x] F. GEO/AI: crawler rules, llms-full.txt freshness, answer-first intros
 - [ ] G. Fix everything found, commit, final report
 Findings are saved in DEEP-AUDIT.md
+
+
+## Domain audit — 2026-12-22
+- [x] Sitemap inventory: 103 URLs; repository contains 103 page `index.html` files; path-level sitemap/file mapping has no missing or extra page files.
+- [x] Live crawler audit `b3d7026f-488e-4c15-8261-31ab9240b617`: 50 pages fetched, all HTTP 200; crawl stopped at the plan's 50-page cap with 54 candidate URLs not covered.
+- [x] Crawler issue: `/pickup-drop-taxi/` title was 62 characters; shortened in this change set.
+- [x] Search Console review: 495 query/page rows for 2026-09-19 through 2026-12-19. Priority pages include Door of Heaven, Munnar car rental, Kerala taxi package, Cochin Airport transfer and jeep safari. Some related page pairs share queries; no destructive redirects were made.
+- [x] GA4 review: property `properties/478206339`, one connected web stream with measurement ID `G-2D2GY798CT`; removed an unverified second ID from `/pickup-drop-taxi/`.
+- [ ] Remaining pages need a second live crawl pass; Lighthouse/Core Web Vitals could not be retrieved because audit credits were insufficient.
+- [ ] Verify Search Console indexing and current Core Web Vitals after deployment; request sitemap reprocessing where needed.
+- [ ] Validate real WhatsApp/call enquiries and conversion event setup against actual bookings.
+
+- [x] Corrected the Kerala taxi package FAQ so the 5+ day rate card is not described as a single-day tariff; aligned hidden pricing data attributes to visible prices.
+- [x] Added the missing Ertiga 5+ day offer to homepage structured data; updated the supplied Facebook Page URL in homepage schema, selected priority pages, shared footer and `llms.txt`.
+- [x] Replaced an unverified "Neelakurinji is blooming right now" claim with evergreen seasonal guidance; distinguished the Thekkady sightseeing page from the direct transfer page.

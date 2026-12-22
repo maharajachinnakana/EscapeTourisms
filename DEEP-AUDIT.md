@@ -8,3 +8,18 @@
 | D Headers | Added X-Frame-Options SAMEORIGIN and 1 day caching for css and js. |
 | E Cannibalisation | No duplicate titles or H1s. |
 | F GEO/AI | llms.txt and llms-full.txt now include the stay and route pages. |
+
+
+## Additional findings — 2026-12-22
+
+| Area | Finding / action |
+|---|---|
+| Crawl coverage | Sitemap/repository match: 103 pages. New live audit covered 50 pages (all HTTP 200) and stopped at the 50-page cap with 54 candidate URLs not crawled. This is not a complete live crawl. |
+| Search intent | GSC query/page data shows some overlap among Thekkady route vs direct transfer, airport guide vs nearest-airport guide, jeep hub vs Kolukkumalai detail, camping vs stays, and accommodation pages. These need intent separation and monitoring, not automatic redirects. |
+| Booking page content | Kerala taxi package FAQ contradicted its 5+ day scope by saying the same rate applies to single-day trips. FAQ corrected to require a separate quote for 1–4 day trips. |
+| Pricing data | Hidden data-rate values for Innova, Innova Crysta, Jeep and Traveller did not match the visible approved 5+ day package prices. Values aligned; calculator options already matched. |
+| Structured data | Added the missing Ertiga ₹2,700/day 5+ day offer to homepage package structured data. |
+| Analytics | `/pickup-drop-taxi/` configured an extra measurement ID `G-N1M0815SB3`, while connected GA4 reports one web stream `G-2D2GY798CT`; the unverified extra config was removed. |
+| Social identity | Updated the supplied Facebook Page URL in homepage schema, selected key landing pages, footer master copy and `llms.txt`. A repository-wide sweep of every static page remains outstanding. |
+| Seasonal content | Removed the unverified "Neelakurinji is blooming right now" claim from the Thekkady sightseeing route page. |
+| Performance | Lighthouse/Core Web Vitals were not retrieved because OpenSEO audit credits were insufficient; this remains unverified. |
