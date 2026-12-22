@@ -80,3 +80,14 @@ munnar-distance-chart, munnar-fare-calculator (JS), munnar-2-3-4-day-taxi-packag
 | /chinnakanal-suryanelli-sightseeing-packages/ | Chinnakanal and Suryanelli local sightseeing taxi packages |
 
 Commercial inventory total for this pass: 78 URLs. These pages were added because their primary intent is booking or a service enquiry, not general inspiration content.
+
+
+## Commercial intent realignment — 2026-12-22
+- `/munnar-sightseeing/`: core local sightseeing taxi booking.
+- `/munnar-sightseeing-packages/`: one-day route-wise package catalogue only.
+- `/munnar-tour-packages/`: multi-day Munnar itinerary hub; one-day package cards and duplicate multi-day fare table removed. Detailed 2–4 day fares live on `/munnar-2-3-4-day-taxi-packages/`.
+- `/kerala-taxi-package/`: taxi-only 5+ day per-day rates; `/kerala-tour-packages/`: Kerala itinerary planning. Keep inclusions and price basis separate.
+- `/munnar-to-thekkady-taxi/`: direct point-to-point transfer; `/munnar-sightseeing/thekkady-route/`: planned sightseeing stops along the way.
+- `/munnar-car-rental-with-driver/`: chauffeur-driven only; self-drive is not offered.
+- `/munnar-resort-pickup-drop-taxi/`: resort transfer intent; H1, title, description and opening copy aligned to pickup/drop, with full-day sightseeing treated separately.
+- Query validation source: Search Console 2026-09-19 to 2026-12-19. 44 of the 78 commercial URLs surfaced query/page rows in this export; remaining URLs require keyword-demand validation before aggressive rewriting.
