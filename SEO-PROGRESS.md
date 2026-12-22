@@ -53,3 +53,5 @@ Findings are saved in DEEP-AUDIT.md
 - [x] Updated homepage FAQ and FAQ structured data to explicitly limit the 100 km/day and ₹18/km package rule to 5+ day trips; 1–4 day itineraries require a separate quote.
 
 - [x] Shortened the Thekkady sightseeing route meta description from 194 to 141 characters across meta, Open Graph, Twitter and structured page description after the second live crawl flagged it.
+
+- [x] Synced the Kerala taxi package page's four visible FAQs with FAQPage JSON-LD, removed three schema-only FAQs that were not shown on the page, and clarified 5+ day eligibility and 1–4 day quote rules.
