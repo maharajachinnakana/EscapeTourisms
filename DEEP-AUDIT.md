@@ -23,3 +23,9 @@
 | Social identity | Updated the supplied Facebook Page URL in homepage schema, selected key landing pages, footer master copy and `llms.txt`. A repository-wide sweep of every static page remains outstanding. |
 | Seasonal content | Removed the unverified "Neelakurinji is blooming right now" claim from the Thekkady sightseeing route page. |
 | Performance | Lighthouse/Core Web Vitals were not retrieved because OpenSEO audit credits were insufficient; this remains unverified. |
+
+
+## Homepage/live content correction — 2026-12-22
+- Production homepage's visible Kerala taxi package panel had outdated prices despite structured data being correct. Corrected to Etios ₹2,500; Ertiga ₹2,700; Jeep ₹2,700; Innova ₹2,800; Innova Crysta ₹3,000; Traveller ₹4,000; Urbania ₹5,000 per vehicle/day for 5+ day trips. Includes 100 km/day; extra distance ₹18/km. Traveller and Urbania are shown separately.
+- Added 5+ day eligibility and separate quote language for 1–4 day trips to homepage and `llms-full.txt`.
+- Removed homepage's unverified "Neelakurinji is blooming right now" message.
