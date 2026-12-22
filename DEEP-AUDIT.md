@@ -67,3 +67,25 @@
 - Full real-device mobile booking tests and Lighthouse/Core Web Vitals remain outstanding.
 - Validate GA4 contact event semantics and record actual WhatsApp/call bookings separately.
 - Continue page-specific content improvements only where GSC demand, search intent or customer booking friction justifies them.
+
+
+## GSC refinement and second technical audit — 2026-12-22
+
+### GSC / GA4 evidence
+- GSC 2026-09-19 to 2026-12-19: `/door-of-heaven-munnar/` received 1,988 page impressions, 9 clicks, CTR 0.45%, average position 9.9. Its page query rows include "door to heaven munnar" (210 impressions, position 10.4), "door of heaven" (130, position 10.8), and "door of heaven munnar timings" (32, position 7.1). Updated title/description to cover both name variants and intent without asserting an unverified exact entry fee in the snippet.
+- `/munnar-car-rental-with-driver/` query rows include "car rental in munnar" (49 impressions, position 68), "car on rent in munnar" (42, position 68.8), and "rent a car in munnar with driver" (42, position 44.7). Updated title, description and opening copy; the page now explicitly says all vehicles are chauffeur-driven and day/local vs multi-day package fares are separate. Do not target self-drive intent as a service we don't provide.
+- `/kerala-taxi-package/` query "kerala taxi packages": 85 impressions, avg position 73.7. Existing page metadata and rate correction remain in place.
+- GA4 organic landing pages 2026-11-24 to 2026-12-21: 15 rows; no transactions or purchase revenue. `ads_conversion_Contact_1` showed an unusually high 1,384 events on `/munnar-sightseeing/` in the all-channel event report. This is a measurement anomaly requiring manual test; it must not be represented as bookings.
+
+### Seasonal accuracy
+- The Neelakurinji page previously asserted a bloom was happening "right now in 2026" and called one site the most active bloom site. Without verified current field evidence, those claims were removed. The page now says flowering is seasonal and current visibility/access should be confirmed before travel. Visible FAQ and FAQPage schema were updated together.
+
+### Technical audit scope
+- New domain audit `cde721fa-305c-494f-8fa4-83512be4bb19` completed with 50/50 pages crawled. It stopped at the free page cap; 54 URLs remained uncrawled. The only returned issue was the page-cap warning; no other issue types were reported in the crawled sample.
+- Lighthouse requested for 20 samples but 0 completed / 20 failed; no Core Web Vitals or Lighthouse scores can be claimed from this run.
+- 50-page sample: all listed pages returned HTTP 200; no missing title or H1 surfaced in the sampled page report; images missing alt were 0 in sampled rows. This is not a full-site pass because 54 URLs were not crawled.
+
+### Remaining verification
+- Test GA4 contact event firing in a real browser and confirm Ads import semantics before counting enquiries.
+- Re-run technical audit in batches/subfolders to cover remaining 54 URLs; obtain Lighthouse data with a working renderer.
+- Real Android device booking form and WhatsApp end-to-end QA remain outstanding.
