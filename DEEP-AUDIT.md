@@ -35,3 +35,10 @@
 - Thekkady sightseeing route page meta/OG/Twitter/structured description shortened from 194 to 141 characters after the Dec 22 second crawler pass flagged it. The page remains separated by intent from the direct Thekkady taxi transfer page.
 
 - Kerala taxi package: the HTML showed four FAQ questions while FAQPage JSON-LD contained seven (three were not visible). Removed the three schema-only entries and aligned all four JSON-LD answers with the visible FAQ text; clarified the 5+ day rate scope and the separate quote for shorter trips.
+
+
+## Commercial-intent pass — 2026-12-22
+- GSC query/page and GA4 landing-page/conversion data reviewed for 2026-09-19 to 2026-12-19 (GSC) and 2026-11-24 to 2026-12-21 (GA4). High-priority commercial pages: car rental (182 impressions, avg pos 56), Kerala taxi package (125, 71.4), airport transfer (37, 63.2), jeep safari hub (92, 46.4), Kolukkumalai detail (96, 44.9), Thekkady sightseeing route (125, 58.5). Munnar sightseeing has overlapping query matches across its hub and resort-pickup/rates pages; preserve separate intents and strengthen hub role.
+- GA4 organic key event `ads_conversion_Contact_1` totalled 6 in the latest 28 complete days vs 46 in the prior 28-day period. Events were recorded on homepage (3), Top Station route (2) and Thekkady sightseeing route (1). Treat as contact events, not confirmed bookings; event count decline requires measurement validation.
+- Competitor review: HurryUp Cabs exposes a step-by-step booking flow and multiple trip types; BCabs and Travel Talk publish vehicle-specific fixed fares, capacities, inclusions and luggage details; Kera Cabs provides date-sensitive fare lookup; Munnar Sightseeing Cabs lists route-wise sightseeing options and tariffs. Adopt transparent fare scope, passenger/luggage fit, route inclusions, booking steps and date-specific quote clarity; do not copy their copy, rates or unsupported claims.
+- Updated Kerala package, car rental, taxi rates and Tempo Traveller commercial messaging to clarify distinct intents and pricing scope. No unverified price changes made.
