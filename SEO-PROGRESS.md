@@ -57,3 +57,15 @@ Findings are saved in DEEP-AUDIT.md
 - [x] Synced the Kerala taxi package page's four visible FAQs with FAQPage JSON-LD, removed three schema-only FAQs that were not shown on the page, and clarified 5+ day eligibility and 1–4 day quote rules.
 
 - [x] Commercial intent pass: removed the out-of-season "Neelakurinji is blooming right now" banner from the Kerala taxi package page; made car-rental quick answer and FAQ explicitly distinguish 5+ day package rates from 1–4 day quotes; refocused Munnar Taxi Rates metadata on local per-day taxi fare intent; clarified Urbania local sightseeing fare vs multi-day package quotation on Tempo Traveller page.
+
+
+## Commercial SEO quality pass — 2026-12-22
+- [x] Reviewed all 72 URLs in the previous commercial-intent register at source level: title, meta description, H1, body text volume, visible FAQ count vs FAQPage schema count, JSON-LD parsing and stale seasonal promo claims.
+- [x] Expanded the commercial register to 78 URLs after adding overlooked booking-intent pages: Munnar sightseeing adventures, Kochi direction, Coimbatore/Chinnar direction, early-morning package, Eravikulam–Tea Museum–Lakkam package, and Chinnakanal–Suryanelli sightseeing packages.
+- [x] Search Console query/page mapping (2026-09-19 to 2026-12-19) and GA4 organic landing pages/key events (2026-11-24 to 2026-12-21) reviewed. Strongest commercial gaps remain Munnar car rental, Kerala taxi packages, Cochin Airport transfer, Munnar jeep safari and Kolukkumalai jeep booking.
+- [x] Competitor booking/fare feature review: fixed route fares, seat/bag capacity, trip/date/flight fields, clear included/excluded charges, route-wise tariffs, booking steps and driver/pickup confirmation. Adopted the useful clarity patterns without copying competitor text, rates, reviews or unverified promises.
+- [x] Removed expired Neelakurinji "blooming right now" banner from 12 commercial/service pages.
+- [x] Corrected `/munnar-taxi-rates/` Kerala package table and quick answer to approved 5+ day rates: Etios ₹2,500; Ertiga ₹2,700; Jeep ₹2,700; Innova ₹2,800; Innova Crysta ₹3,000; Traveller ₹4,000; Urbania ₹5,000. Includes 100 km/day; extra ₹18/km; 1–4 day trips require a separate quote.
+- [x] Replaced unsupported generic claims about "typical cab operators" on the taxi-rates page with a practical quote-comparison checklist covering trip type, vehicle/group, included kilometres, extra costs and pickup/itinerary details.
+- [x] Added matching visible FAQ and FAQPage schema clarifying that published Kerala package rates do not apply to 1–4 day trips.
+- [ ] Remaining work: page-by-page content gap upgrades on pages with material GSC query demand; complete mobile real-device QA; validate actual enquiry tracking against confirmed bookings; secure Core Web Vitals measurements.
