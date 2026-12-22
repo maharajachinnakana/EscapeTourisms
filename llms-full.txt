@@ -6,7 +6,7 @@ Bases: Munnar, Devikulam, Chinnakanal (Idukki, Kerala 685612). Drivers can help 
 
 ## Core fares
 Munnar local sightseeing, per day: Swift Dzire ₹2,000; Etios ₹2,300; Ertiga ₹2,500; off-road Jeep ₹3,000; Innova Crysta ₹3,500; Traveller Urbania ₹4,500.
-Kerala taxi package, per day (100 km included, extra ₹18 per km, pickup point to pickup point): Etios ₹2,500; Ertiga ₹2,700; Innova ₹3,000; Innova Crysta ₹3,500; Jeep ₹3,500; Traveller Urbania ₹4,500.
+Kerala taxi package for trips of 5 days or longer only (per vehicle, per day; 100 km included, extra ₹18 per km, pickup point to pickup point): Etios ₹2,500; Ertiga ₹2,700; Jeep ₹2,700; Innova ₹2,800; Innova Crysta ₹3,000; Traveller ₹4,000; Urbania ₹5,000. For 1–4 day trips, request a separate quote.
 Jeep safari: Munnar local safari ₹3,000 per day; Kolukkumalai sunrise ₹3,200 per trip; Chaduranga Para ₹3,500 per trip; Bose Peak trekking add-on from ₹700 per head plus waiting charges.
 Pickup and drop (per vehicle; first fare when a one-way taxi is available, second when not): Cochin airport to Munnar ₹4,000 / ₹5,500; Munnar to Cochin airport or Aluva ₹3,500 / ₹4,500; Aluva or Ernakulam station to Munnar ₹3,500 / ₹4,500; Munnar to Alleppey ₹4,500 / ₹6,500; Thekkady homestay (Ben Cottage, Kumily) from ₹2,100 per room with breakfast; Thekkady package for 2 (room, sightseeing cab, breakfast, dinner) from ₹7,000; Alleppey to Munnar sedan ₹6,500, larger vehicle ₹7,500, with tea break and short stops included.
 
@@ -397,7 +397,7 @@ A: Ask when you book; terms depend on the trip and season.
 Q: Can I change my plan after booking?
 A: Tell us as early as possible and we adjust where we can.
 Q: What is included in the Kerala taxi package?
-A: 100 km per day, with extra kilometres at ₹18 per km. Tolls, parking and permits are quoted on the trip.
+A: For trips of 5 days or longer, the package includes 100 km per day; extra kilometres are ₹18/km. The published vehicle-wise 5+ day rates are listed on the package page. Trips of 1–4 days require a separate quote. Tolls, parking and permits are quoted separately.
 Q: Do you provide drivers who know the hills?
 A: Yes, local drivers who know the ghat roads.
 Q: Can I get a vehicle for a large group?
@@ -696,15 +696,15 @@ A: Optional activities, tickets and food are separate unless confirmed.
 
 ## Kerala Taxi Package,
                     
-                    ₹2,500/Day — 100km Included.
+                    from ₹2,500/day — 5+ Day Trips Only.
 URL: https://www.escapetourisms.com/kerala-taxi-package/
-Kerala taxi package from ₹2,500 per day with a 100 km limit. Etios, Ertiga, Innova Crysta, Jeep and Traveller Urbania for a full Kerala tour.
+Kerala taxi packages for trips of 5 days or longer, starting from ₹2,500 per vehicle per day. 100 km per day included; extra distance ₹18/km. Shorter trips need a separate quote.
 Q: How is the Kerala taxi package rate calculated?
-A: The Kerala taxi package rate is calculated per day with a 100 km limit, pickup point to pickup point. If you cover more than 100 km in a day, extra distance is billed at ₹18 per km.
+A: Published per-day Kerala taxi package rates apply only to trips of 5 days or longer. Each day includes 100 km, calculated pickup point to pickup point; extra distance is ₹18/km. For 1–4 day trips, request a separate quote.
 Q: What is included in the per day Kerala taxi package price?
 A: The per day price includes the vehicle, driver and fuel for up to 100 km. Toll, parking, entry tickets and the driver's food and stay for multi-day trips are usually extra.
 Q: Can I book a Kerala taxi package for multiple days?
-A: Yes, the Kerala taxi package can be booked for single days or multi-day tours across Kerala, with the same per-day rate and 100 km limit applied each day.
+A: The published vehicle-wise rates apply only to trips of 5 days or longer. For 1–4 day trips, request a separate quote; those trips do not use this 5+ day rate card.
 Q: What happens if I travel more than 100 km in a day?
 A: Any distance beyond the 100 km daily limit is charged at ₹18 per km, calculated at the end of the trip based on the vehicle's odometer reading.
 Q: What does the 100 km per day include?
