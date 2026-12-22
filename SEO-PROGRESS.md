@@ -79,3 +79,13 @@ Findings are saved in DEEP-AUDIT.md
 - [x] Revalidated JSON-LD on all three pages; all blocks parse successfully.
 - [ ] Latest 50-page technical audit crawled 50 pages; 54 URLs remained uncrawled due to the free audit page cap. Lighthouse sample (20) failed to return results, so performance scores are not verified.
 - [ ] GA4 `ads_conversion_Contact_1` measurement needs manual test: report shows an unusually high 1,384 events on `/munnar-sightseeing/` in the selected period. Do not treat this as bookings until event firing and Ads import are validated.
+
+
+## Final technical coverage update — 2026-12-22
+- [x] Covered all 103 sitemap URLs: 50-page domain crawl plus focused subfolder/single-URL crawls for the remaining sitemap entries. Crawls completed without blocked/rate-limited responses in the audited pages.
+- [x] Targeted page audits found metadata length notices only: title/description length on nine pages. Titles/descriptions were shortened; Tempo Traveller description received a final one-character-over-limit trim.
+- [x] Munnar Sightseeing (6 pages) and Jeep Safari (3 pages) subfolder audits returned no SEO issue rows.
+- [x] Fixed a malformed Kerala package rate table on `/munnar-taxi-rates/`: closed the caption correctly, restored the Vehicle/Seats/Per day header, and removed orphaned legacy rows. Confirmed seven package rows remain with the published 5+ day fares.
+- [ ] Lighthouse did not return scores (0/20 completed in the root audit). Core Web Vitals are not verified.
+- [ ] Android real-device booking and WhatsApp handoff tests remain pending; these cannot be completed from source inspection alone.
+- [ ] GA4 key event `ads_conversion_Contact_1` exists as a key event and Admin reports no configuration issues. Latest 28 complete days of organic traffic: 39 sessions, 35 active users, 24 engaged sessions, 6 key events, 0 transactions. It is a contact event, not confirmed bookings. The separate all-channel report shows many events on the Munnar Sightseeing landing page; compare with real enquiries before using it as a business KPI.

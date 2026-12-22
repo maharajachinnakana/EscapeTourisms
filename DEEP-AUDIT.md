@@ -89,3 +89,13 @@
 - Test GA4 contact event firing in a real browser and confirm Ads import semantics before counting enquiries.
 - Re-run technical audit in batches/subfolders to cover remaining 54 URLs; obtain Lighthouse data with a working renderer.
 - Real Android device booking form and WhatsApp end-to-end QA remain outstanding.
+
+
+## Final technical coverage update — 2026-12-22
+
+- Sitemap contains 103 URLs. Completed the 50-page domain crawl, then audited the remaining sitemap URLs through focused single-page/subfolder crawls. All targeted crawl jobs completed. The `/munnar-sightseeing/` (6 pages) and `/jeep-safari/` (3 pages) subfolder audits returned no issue rows.
+- Findings in the targeted pages were metadata length notices only (title/meta description too long). Shortened affected metadata, including the final Tempo Traveller description trim. The root crawl itself stopped at its 50-page provider cap, so coverage was completed with focused crawls rather than one large crawl.
+- Live source inspection found malformed markup in the Kerala package table on `/munnar-taxi-rates/`: the caption was not closed, the header was missing, and old rows remained after the Urbania row. Fixed the caption, restored the Vehicle/Seats/Per day header, and removed legacy rows. The seven 5+ day package rows now match the confirmed rates: Etios ₹2,500; Ertiga ₹2,700; Jeep ₹2,700; Innova ₹2,800; Innova Crysta ₹3,000; Traveller ₹4,000; Urbania ₹5,000.
+- Lighthouse was requested on the root audit but 0/20 samples completed. No Core Web Vitals or Lighthouse scores are available.
+- GA4 Admin measurement health: one web stream, two key events (`purchase`, `ads_conversion_Contact_1`), zero reported configuration issues. Organic Search (2026-11-24 to 2026-12-21): 39 sessions, 35 active users, 24 engaged sessions, 6 key events, 0 transactions. Contact event counts are not booking counts. All-channel event report has many contact events attributed to the Munnar Sightseeing landing page; validate against real WhatsApp/call enquiries before treating this as a KPI.
+- Android booking form and WhatsApp end-to-end testing remain outstanding. Source and crawler checks cannot verify the real handset interaction or whether an enquiry was received by the business.
