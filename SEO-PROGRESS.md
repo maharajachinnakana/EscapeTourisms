@@ -69,3 +69,13 @@ Findings are saved in DEEP-AUDIT.md
 - [x] Replaced unsupported generic claims about "typical cab operators" on the taxi-rates page with a practical quote-comparison checklist covering trip type, vehicle/group, included kilometres, extra costs and pickup/itinerary details.
 - [x] Added matching visible FAQ and FAQPage schema clarifying that published Kerala package rates do not apply to 1–4 day trips.
 - [ ] Remaining work: page-by-page content gap upgrades on pages with material GSC query demand; complete mobile real-device QA; validate actual enquiry tracking against confirmed bookings; secure Core Web Vitals measurements.
+
+
+## GSC refinement and second technical audit — 2026-12-22
+- [x] Re-read Search Console query/page data for 2026-09-19 to 2026-12-19 and GA4 organic landing pages/conversions for 2026-11-24 to 2026-12-21.
+- [x] Improved Door of Heaven title/description to cover Door of Heaven / Door to Heaven, entry details, timings, route and taxi intent without repeating an unverified entry price in the snippet.
+- [x] Improved Munnar Car Rental title/description and intro to align with "car rental in Munnar", "car on rent in Munnar" and "rent a car in Munnar with driver"; made clear that all vehicles are chauffeur-driven and short-day vs multi-day pricing is separate.
+- [x] Removed unverified "blooming right now in 2026" claims from the Neelakurinji page; changed it to a seasonal guide with current status/access confirmation required. Updated visible FAQ and FAQPage schema together.
+- [x] Revalidated JSON-LD on all three pages; all blocks parse successfully.
+- [ ] Latest 50-page technical audit crawled 50 pages; 54 URLs remained uncrawled due to the free audit page cap. Lighthouse sample (20) failed to return results, so performance scores are not verified.
+- [ ] GA4 `ads_conversion_Contact_1` measurement needs manual test: report shows an unusually high 1,384 events on `/munnar-sightseeing/` in the selected period. Do not treat this as bookings until event firing and Ads import are validated.
