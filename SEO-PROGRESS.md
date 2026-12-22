@@ -51,3 +51,5 @@ Findings are saved in DEEP-AUDIT.md
 - [x] Updated `llms-full.txt` to align Kerala package prices, 5+ day eligibility and short-trip quote rules with the approved rate card.
 
 - [x] Updated homepage FAQ and FAQ structured data to explicitly limit the 100 km/day and ₹18/km package rule to 5+ day trips; 1–4 day itineraries require a separate quote.
+
+- [x] Shortened the Thekkady sightseeing route meta description from 194 to 141 characters across meta, Open Graph, Twitter and structured page description after the second live crawl flagged it.

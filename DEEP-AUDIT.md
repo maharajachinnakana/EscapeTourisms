@@ -31,3 +31,5 @@
 - Removed homepage's unverified "Neelakurinji is blooming right now" message.
 
 - Homepage quick-answer FAQ and its structured-data answer now explicitly state that the 100 km/day and ₹18/km terms apply to 5+ day trips only; shorter trips need a separate quote.
+
+- Thekkady sightseeing route page meta/OG/Twitter/structured description shortened from 194 to 141 characters after the Dec 22 second crawler pass flagged it. The page remains separated by intent from the direct Thekkady taxi transfer page.
