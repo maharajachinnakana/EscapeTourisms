@@ -42,3 +42,28 @@
 - GA4 organic key event `ads_conversion_Contact_1` totalled 6 in the latest 28 complete days vs 46 in the prior 28-day period. Events were recorded on homepage (3), Top Station route (2) and Thekkady sightseeing route (1). Treat as contact events, not confirmed bookings; event count decline requires measurement validation.
 - Competitor review: HurryUp Cabs exposes a step-by-step booking flow and multiple trip types; BCabs and Travel Talk publish vehicle-specific fixed fares, capacities, inclusions and luggage details; Kera Cabs provides date-sensitive fare lookup; Munnar Sightseeing Cabs lists route-wise sightseeing options and tariffs. Adopt transparent fare scope, passenger/luggage fit, route inclusions, booking steps and date-specific quote clarity; do not copy their copy, rates or unsupported claims.
 - Updated Kerala package, car rental, taxi rates and Tempo Traveller commercial messaging to clarify distinct intents and pricing scope. No unverified price changes made.
+
+
+## Commercial SEO and competitor quality pass — 2026-12-22
+
+### First-party demand evidence
+- Search Console period: 2026-09-19 to 2026-12-19. High-intent page/query gaps include `car rental in munnar` (49 impressions, avg position 68) and `car on rent in munnar` (42, avg position 68.8) on `/munnar-car-rental-with-driver/`; `kerala taxi packages` (85, avg position 73.7) on `/kerala-taxi-package/`; Cochin Airport-to-Munnar taxi/fare variants on `/kochi-airport-to-munnar-taxi/` (positions approx. 69.7–75.3); jeep safari queries (positions approx. 61–73) and Kolukkumalai booking queries (multiple rows with 10–19 impressions, positions approx. 32–58).
+- GA4 period: 2026-11-24 to 2026-12-21. Organic Search: 39 sessions, 35 active users, 24 engaged sessions, 6 key events, 0 transactions. Key event `ads_conversion_Contact_1` recorded 6 times (homepage 3, Top Station route 2, Thekkady sightseeing route 1). It is a contact event, not verified bookings; do not treat it as booking revenue.
+
+### Competitor feature comparison
+- Travel Talk Cabs publishes a route fare before checkout, vehicle seat and bag fit, fare inclusions/exclusions, flight landing time and a three-step booking path with driver details before pickup. Useful adaptation: clearer quote details and passenger/luggage suitability; do not claim all-in pricing unless the business confirms the exact cost components.
+- Kera Cabs offers trip type, pickup/drop, date/time, one-way/round-trip and add-stop inputs, then WhatsApp confirmation; its page also displays reviews and rewards. Useful adaptation: collect the details needed for a reliable route quote and state confirmation/payment steps; no rewards or tracking promises copied.
+- BCabs publishes route-specific airport fare matrices, vehicle classes/seating and its point-to-point/return-distance billing conditions. Useful adaptation: visible route and vehicle fare rules, with no copied rates.
+- HurryUp Cabs shows a multi-step booking sequence and trip-type choices. Useful adaptation: simplify the customer's booking journey, without copying offer-your-price or payment features not available to Escape Tourisms.
+- Munnar Sightseeing Cabs publishes direction-wise itineraries, local time windows, vehicle fares, and clear notes that parking/tolls/entry are extra. Useful adaptation: route-specific fare and inclusion clarity; do not reproduce competitor wording or their prices.
+
+### Actions implemented
+- Removed the stale "Neelakurinji is blooming right now" promotion from 12 pages found by repository-wide exact phrase search.
+- Corrected `/munnar-taxi-rates/` 5+ day package rates to the owner-approved rate card; made the 5+ day scope explicit in quick answers, the package table and FAQ schema; 1–4 day trips now point to a separate quote.
+- Replaced the taxi-rates page's unsupported generic comparison with a checklist to compare trip type, vehicle/group, included distance, extra charges and pickup/route terms.
+- Commercial register expanded from 72 to 78 URLs after identifying six missed transactional subpages/packages. The 78-page source-level check found that most pages already have a single H1, substantive body copy, visible FAQ entries and valid JSON-LD; blanket rewrites are not justified.
+
+### Remaining verification
+- Full real-device mobile booking tests and Lighthouse/Core Web Vitals remain outstanding.
+- Validate GA4 contact event semantics and record actual WhatsApp/call bookings separately.
+- Continue page-specific content improvements only where GSC demand, search intent or customer booking friction justifies them.
