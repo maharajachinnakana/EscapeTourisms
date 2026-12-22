@@ -33,3 +33,5 @@
 - Homepage quick-answer FAQ and its structured-data answer now explicitly state that the 100 km/day and ₹18/km terms apply to 5+ day trips only; shorter trips need a separate quote.
 
 - Thekkady sightseeing route page meta/OG/Twitter/structured description shortened from 194 to 141 characters after the Dec 22 second crawler pass flagged it. The page remains separated by intent from the direct Thekkady taxi transfer page.
+
+- Kerala taxi package: the HTML showed four FAQ questions while FAQPage JSON-LD contained seven (three were not visible). Removed the three schema-only entries and aligned all four JSON-LD answers with the visible FAQ text; clarified the 5+ day rate scope and the separate quote for shorter trips.
