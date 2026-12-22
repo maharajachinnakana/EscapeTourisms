@@ -159,6 +159,13 @@ Do not copy competitor prices or claim dynamic booking, live tracking, 24/7 disp
 - `/munnar-resort-pickup-drop-taxi/`: H1 corrected from “Sightseeing Taxi” to “Drop Taxi” so it matches resort transfer intent.
 - `/munnar-tour-packages/`: removed duplicate one-day package cards and duplicated 2–4 day fare table; now a multi-day Munnar itinerary hub linking to the one-day package catalogue and detailed 2–4 day taxi plan. Title/meta description and FAQ structured answer updated.
 
+
+## Additional current search-result competitor observations
+- **Munnar Forever / Munnar Tour Planner and Advisor:** broad one-stop positioning across taxi, sightseeing, airport transfers, cottages/rooms, jeep safari and custom Kerala itineraries. Useful lesson: clearly group service families and let customers request a custom itinerary; do not claim accommodation inventory unless actually bookable. Public result: https://munnartourplannerandadvisor.com/
+- **Munnar Trip Makers:** route-led taxi service positioning with actual fleet/road imagery and local travel guidance. Useful lesson: show Escape Tourisms' own vehicles and local route experience, not generic stock claims. Public result: https://www.munnartripmakers.com/cab-service/
+- **OneDay.Travel:** day-tour pages expose vehicle-by-vehicle fares, passenger capacity, what is included/excluded, itinerary and enquiry route. Useful lesson: package pages should show per-vehicle pricing and separate tickets/activities clearly; do not copy its prices. Public result: https://oneday.travel/munnar-sightseeing-trip-with-top-station/
+- **Munnar Tourist Places:** vehicle booking page segments local sightseeing, airport pickup/drop and outstation services. Useful lesson: keep service categories easy to scan and link each to a dedicated booking page. Public result: https://www.munnartouristplaces.com/munnar-taxi-booking
+
 ## Remaining priorities
 1. Munnar sightseeing hub — weak GSC visibility for the head booking query.
 2. Cochin Airport transfer — weak positions around 74–75; improve fare transparency only with owner-confirmed vehicle prices.
