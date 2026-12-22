@@ -924,6 +924,141 @@ function initBookingForm() {
         return;
     }
 
+    /* ======================================================
+       OPTIONAL BOOKING DETAILS
+       Add once to the shared form. These fields stay optional
+       so quick enquiries are never blocked.
+    ====================================================== */
+
+    function addOptionalBookingField({
+        id,
+        name,
+        label,
+        afterId,
+        type = "text",
+        placeholder = "",
+        options = null,
+        fullWidth = false
+    }) {
+        if (form.querySelector("#" + id)) {
+            return form.querySelector("#" + id);
+        }
+
+        const anchor = form.querySelector("#" + afterId);
+        const anchorField = anchor && anchor.closest(".bookingField");
+
+        if (!anchorField) {
+            return null;
+        }
+
+        const field = document.createElement("div");
+        field.className = fullWidth
+            ? "bookingField bookingFieldFull"
+            : "bookingField";
+
+        const fieldLabel = document.createElement("label");
+        fieldLabel.htmlFor = id;
+        fieldLabel.textContent = label;
+
+        let control;
+
+        if (options) {
+            control = document.createElement("select");
+
+            const emptyOption = document.createElement("option");
+            emptyOption.value = "";
+            emptyOption.textContent = "Select if known";
+            control.appendChild(emptyOption);
+
+            options.forEach((option) => {
+                const item = document.createElement("option");
+                item.value = option.value;
+                item.textContent = option.label;
+                control.appendChild(item);
+            });
+        } else if (type === "textarea") {
+            control = document.createElement("textarea");
+            control.rows = 3;
+        } else {
+            control = document.createElement("input");
+            control.type = type;
+        }
+
+        control.id = id;
+        control.name = name;
+        control.autocomplete = "off";
+
+        if (placeholder) {
+            control.placeholder = placeholder;
+        }
+
+        field.append(fieldLabel, control);
+        anchorField.insertAdjacentElement("afterend", field);
+
+        return control;
+    }
+
+    addOptionalBookingField({
+        id: "bookingTime",
+        name: "travelTime",
+        label: "Preferred Pickup / Arrival Time (optional)",
+        afterId: "bookingDate",
+        type: "time"
+    });
+
+    addOptionalBookingField({
+        id: "bookingLuggage",
+        name: "luggage",
+        label: "How much luggage? (optional)",
+        afterId: "bookingTravellers",
+        options: [
+            { value: "No luggage", label: "No luggage" },
+            { value: "1 bag", label: "1 bag" },
+            { value: "2 bags", label: "2 bags" },
+            { value: "3–4 bags", label: "3–4 bags" },
+            { value: "5+ bags", label: "5+ bags" }
+        ]
+    });
+
+    const tripTypeSelect = form.querySelector("#bookingTripType");
+
+    if (tripTypeSelect) {
+        [
+            { value: "Railway / Bus Station Pickup", label: "Railway / Bus Station Pickup" },
+            { value: "Jeep Safari / Activity Transfer", label: "Jeep Safari / Activity Transfer" },
+            { value: "Stay + Taxi Package", label: "Stay + Taxi Package" }
+        ].forEach((option) => {
+            const exists = Array.from(tripTypeSelect.options)
+                .some((item) => item.value === option.value);
+
+            if (!exists) {
+                const item = document.createElement("option");
+                item.value = option.value;
+                item.textContent = option.label;
+                tripTypeSelect.appendChild(item);
+            }
+        });
+    }
+
+    addOptionalBookingField({
+        id: "bookingArrivalReference",
+        name: "arrivalReference",
+        label: "Flight / Train / Bus Number (optional)",
+        afterId: "bookingTripType",
+        placeholder: "For example, flight number or train name",
+        fullWidth: true
+    });
+
+    addOptionalBookingField({
+        id: "bookingStops",
+        name: "requestedStops",
+        label: "Requested Stops / Places (optional)",
+        afterId: "bookingArrivalReference",
+        type: "textarea",
+        placeholder: "List sightseeing places, en-route stops or any preferred route.",
+        fullWidth: true
+    });
+
 
     /* ======================================================
        MOBILE BUTTON ORIGINAL POSITION
@@ -1298,6 +1433,18 @@ function initBookingForm() {
         const tripType =
             formData.get("tripType") || "";
 
+        const travelTime =
+            formData.get("travelTime") || "";
+
+        const luggage =
+            formData.get("luggage") || "";
+
+        const arrivalReference =
+            formData.get("arrivalReference") || "";
+
+        const requestedStops =
+            formData.get("requestedStops") || "";
+
         const message =
             formData.get("message") || "";
 
@@ -1340,6 +1487,10 @@ Travel Date: ${date}
 Travellers: ${travellers}
 Vehicle: ${vehicle}
 Trip Type: ${tripType}
+Preferred Time: ${travelTime || "Not specified"}
+Luggage: ${luggage || "Not specified"}
+Flight / Train / Bus: ${arrivalReference || "Not specified"}
+Requested Stops / Places: ${requestedStops || "Not specified"}
 
 ━━━━━━━━━━━━━━━━
 ESCAPE PLAN
