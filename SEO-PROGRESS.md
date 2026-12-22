@@ -49,3 +49,5 @@ Findings are saved in DEEP-AUDIT.md
 - [x] Live homepage verification after the Dec 22 production deploy found the visible Kerala taxi package card still carried old prices and omitted the 5+ day restriction. Corrected all seven visible vehicle rates, separated Traveller and Urbania, and labelled the trip-duration scope.
 - [x] Replaced the homepage's stale Neelakurinji "blooming right now" claim with evergreen seasonal guidance.
 - [x] Updated `llms-full.txt` to align Kerala package prices, 5+ day eligibility and short-trip quote rules with the approved rate card.
+
+- [x] Updated homepage FAQ and FAQ structured data to explicitly limit the 100 km/day and ₹18/km package rule to 5+ day trips; 1–4 day itineraries require a separate quote.
