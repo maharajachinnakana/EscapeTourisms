@@ -181,3 +181,41 @@ Do not copy competitor prices or claim dynamic booking, live tracking, 24/7 disp
 - Lighthouse/Core Web Vitals scores are not available from the previous audit run.
 - Android real-device booking/WhatsApp end-to-end QA and GA4 contact-event validation remain outstanding.
 - Pages without a GSC query row need keyword-demand validation before any further commercial rewrite.
+
+
+## Fresh Search Console + GA4 review — 24 December 2026
+**Fresh GSC window:** 21 September–21 December 2026 (Pacific Time), 536 query/page rows.  
+**Fresh GA4 organic landing-page window:** 26 November–23 December 2026 (Asia/Calcutta), 15 landing-page rows.  
+**GA4 organic key events:** 6 `ads_conversion_Contact_1` events across 3 landing pages: homepage (3), Mattupetty–Top Station route (2), Thekkady sightseeing route (1). These are contact key events, not confirmed completed bookings.
+
+### Current query evidence with clear commercial relevance
+| Query | Landing page | Impressions | Avg position | Interpretation |
+|---|---|---:|---:|---|
+| car rental in munnar | /munnar-car-rental-with-driver/ | 49 | 68.0 | Commercial demand exists; page must keep chauffeur-driven-only scope clear. |
+| car on rent in munnar | /munnar-car-rental-with-driver/ | 42 | 68.8 | Similar commercial variant; do not imply self-drive. |
+| rent a car in munnar with driver | /munnar-car-rental-with-driver/ | 42 | 44.7 | Strongest explicit driver-intent phrase in this sample. |
+| camping in munnar | /camping/ | 12 | 59.9 | Low visibility; current rate is quote-only, so improve real campsite/availability facts only when supplied. |
+| camps in munnar | /camping/ | 7 | 50.0 | Same camping intent cluster. |
+| kolukkumalai jeep safari | /jeep-safari/kolukkumalai/ | 20 | 40.2 | Booking intent; page already states jeep price and start window; further gains need trust/process proof. |
+| chathurangapara jeep safari | /jeep-safari/chaduranga-para/ | 5 | 2.8 | Strong niche result; preserve standalone jeep-safari intent. |
+| chathurangapara jeep safari | /chathurangapara-sunrise-tour-package/ | 2 | 6.5 | Related full-day taxi + jeep package; distinguish it from jeep-only booking. |
+| cochin airport to munnar | /kochi-airport-to-munnar-taxi/ | 3 | 69.7 | Transfer page has weak visibility. |
+| taxi service from cochin airport to munnar | /kochi-airport-to-munnar-taxi/ | 6 | 74.2 | Booking-intent opportunity; page now includes fare wording in title/meta and has vehicle-wise fares. |
+| door of heaven munnar | /door-of-heaven-munnar/ | 1,007 | 11.0 | Informational page has far more visibility than core taxi pages; don't force it into commercial taxi intent. |
+
+### GA4 interpretation
+Organic Search produced 15 landing-page rows in the latest 28 complete days. The homepage had 10 sessions, Door of Heaven had 11; the remaining organic landing pages had 1–4 sessions each. The three pages with contact key events are the homepage and two route pages. No GA4 transactions or purchase revenue were recorded in this report. Do not call these contacts confirmed bookings.
+
+### Content changes in the 24 December pass
+- Homepage and twelve priority commercial pages plus the reusable footer partial now state **booking enquiries 7 AM–7 PM**, replacing the incorrect 24/7 claim; their LocalBusiness opening-hours schema was changed from 00:00–23:59 to 07:00–19:00.
+- /kochi-airport-to-munnar-taxi/: title and meta description now explicitly match airport-to-Munnar taxi-fare intent. Removed the unverified “flight tracking” claim in favour of arrival-time coordination.
+- /kerala-taxi-package/: added route-planning examples for multi-city Kerala taxi packages and clarified what the quote confirms. Existing owner-approved 5+ day fares, 100 km/day and ₹18/km extra were not changed.
+- /munnar-car-rental-with-driver/: FAQ now directly states that self-drive vehicles are not offered; chauffeur-driven scope is explicit.
+- /munnar-tour-packages/: removed the misleading one-day ₹2,000 price signal from the hero and CTA, removed one-day package offers from its Service JSON-LD, and updated Open Graph title. The page is now consistently a multi-day itinerary hub.
+- /munnar-sightseeing/thekkady-route/: fare heading and intro now clearly distinguish sightseeing-route pricing from the separate direct-transfer page.
+
+### Verification and limitations
+- JSON-LD on all changed pages parsed successfully; the changed LocalBusiness hours are 07:00–19:00.
+- Exact live SERP competitor refresh could not be completed in this pass because the SERP lookup returned a provider NOT_FOUND response. Earlier public-page feature comparison remains in this document; no new rank-order claim is made.
+- This pass updates the highest-priority pages supported by the latest query evidence; it does not mean all 78 commercial pages have had their full body rewritten. Pages with no proven query demand remain on the validation queue.
+- GA4 key events currently show contact intent only. A separate booking-completion event is needed before measuring completed bookings/revenue reliably.
