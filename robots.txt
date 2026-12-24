@@ -1,4 +1,4 @@
-# Escape Tourisms - https://www.escapetourisms.com
+# Escape Tourisms Munnar - https://www.escapetourisms.com
 # LLM guide: https://www.escapetourisms.com/llms.txt and https://www.escapetourisms.com/llms-full.txt
 
 User-agent: *

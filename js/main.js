@@ -21,7 +21,7 @@ document.addEventListener("DOMContentLoaded", () => {
         try {
             fn();
         } catch (err) {
-            console.error("Escape Tourisms init error in", fn.name, err);
+            console.error("Escape Tourisms Munnar init error in", fn.name, err);
         }
     });
 
@@ -29,7 +29,7 @@ document.addEventListener("DOMContentLoaded", () => {
         try {
             initJourneySwitcher();
         } catch (err) {
-            console.error("Escape Tourisms init error in initJourneySwitcher", err);
+            console.error("Escape Tourisms Munnar init error in initJourneySwitcher", err);
         }
     }
 
@@ -1463,7 +1463,7 @@ function initBookingForm() {
 
         const whatsappMessage =
 
-            `Hello Escape Tourisms,
+            `Hello Escape Tourisms Munnar,
 
 I would like to plan my Kerala trip.
 

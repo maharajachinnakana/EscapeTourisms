@@ -43,7 +43,7 @@
                 altEl.textContent = alt && prices[alt] ? alt + " " + fmt(prices[alt]) : "";
             }
             if (bookBtn) {
-                bookBtn.href = wa("Hello Escape Tourisms, I would like to book: " + v + " " + route +
+                bookBtn.href = wa("Hello Escape Tourisms Munnar, I would like to book: " + v + " " + route +
                     " sightseeing taxi" + (p ? " (starting " + fmt(p) + " per vehicle)" : "") + ".");
             }
             var sel = [];
@@ -51,7 +51,7 @@
             if (count) count.textContent = sel.length + (sel.length === 1 ? " stop selected" : " stops selected");
             if (send) {
                 var lines = [
-                    "Hello Escape Tourisms, I would like a customised sightseeing trip.",
+                    "Hello Escape Tourisms Munnar, I would like a customised sightseeing trip.",
                     "Route: " + route,
                     "Vehicle: " + v + (p ? " (starting " + fmt(p) + " per vehicle)" : ""),
                     people && people.value ? "Travellers: " + people.value : "",
