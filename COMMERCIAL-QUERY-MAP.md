@@ -207,7 +207,7 @@ Do not copy competitor prices or claim dynamic booking, live tracking, 24/7 disp
 Organic Search produced 15 landing-page rows in the latest 28 complete days. The homepage had 10 sessions, Door of Heaven had 11; the remaining organic landing pages had 1–4 sessions each. The three pages with contact key events are the homepage and two route pages. No GA4 transactions or purchase revenue were recorded in this report. Do not call these contacts confirmed bookings.
 
 ### Content changes in the 24 December pass
-- Homepage and seven priority commercial pages plus the reusable footer partial now state **booking enquiries 7 AM–7 PM**, replacing the incorrect 24/7 claim; their LocalBusiness opening-hours schema was changed from 00:00–23:59 to 07:00–19:00.
+- Homepage and eleven priority commercial pages plus the reusable footer partial now state **booking enquiries 7 AM–7 PM**, replacing the incorrect 24/7 claim; their LocalBusiness opening-hours schema was changed from 00:00–23:59 to 07:00–19:00.
 - /kochi-airport-to-munnar-taxi/: title and meta description now explicitly match airport-to-Munnar taxi-fare intent. Removed the unverified “flight tracking” claim in favour of arrival-time coordination.
 - /kerala-taxi-package/: added route-planning examples for multi-city Kerala taxi packages and clarified what the quote confirms. Existing owner-approved 5+ day fares, 100 km/day and ₹18/km extra were not changed.
 - /munnar-car-rental-with-driver/: FAQ now directly states that self-drive vehicles are not offered; chauffeur-driven scope is explicit.
