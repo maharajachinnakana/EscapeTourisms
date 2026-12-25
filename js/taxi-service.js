@@ -82,7 +82,7 @@
 ========================================================== */
 (function () {
     "use strict";
-    var SHOW_SLOTS = true;
+    var SHOW_SLOTS = false;
     if (!SHOW_SLOTS) {
         document.querySelectorAll("img").forEach(function (i) { i.addEventListener("error", function () { i.remove(); }); });
         return;
