@@ -64,6 +64,7 @@
     <link rel="stylesheet" href="/css/navbar.css">
 
     <link rel="stylesheet" href="/css/hero.css">
+    <link rel="stylesheet" href="/css/fare-calculator.css">
 
 
 
@@ -571,6 +572,80 @@
 
         </section>
 
+
+
+        <!-- ==========================================================
+        TRUST STRIP — added 25 Dec 2026 (A+B+C UI/UX)
+        Rated 4.7 stars from 17 Google reviews (verified via Local
+        Falcon, 24 Dec 2026). Review quotes are the same 7 named
+        reviews already published on this page. No new reviews.
+        ========================================================== -->
+        <section class="fxTrust" aria-labelledby="fxTrustHeading">
+            <div class="fxWrap">
+                <span class="fxEyebrow">Why travellers book with us</span>
+                <h2 id="fxTrustHeading">Rated 4.7&#9733; from 17 Google reviews</h2>
+                <p class="fxLead">Real trips, real drivers, published fares. <a href="https://maps.app.goo.gl/VLMgGwM9u9vwjpuu8?g_st=ac" target="_blank" rel="noopener">Read all reviews on Google</a></p>
+                <div class="fxChips">
+                    <span class="fxChip">Included in Madurai &amp; Kodaikanal fares: parking, permit, driver bata, food and fuel</span>
+                    <span class="fxChip">Fares per vehicle &mdash; never per person</span>
+                    <span class="fxChip">Local drivers &mdash; English, Tamil, Malayalam, Hindi</span>
+                </div>
+                <div class="fxReviewStrip" role="list" aria-label="Traveller reviews from Google">
+                    <figure class="fxReviewCard" role="listitem"><span class="fxStars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><blockquote><p>The driver was very knowledgeable about all the spots and locations of Munnar, driving safely and yet always smoothly across the mountains. There were no communication issues either, English and Hindi both were ok to use. We saw many view points, waterfalls, and other locations and never had to stay too long in traffic anywhere.</p></blockquote><figcaption>Ayush Sharma <span>&middot; Google review</span></figcaption></figure>
+                    <figure class="fxReviewCard" role="listitem"><span class="fxStars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><blockquote><p>We booked Escape Tourisms for two days of sightseeing in Munnar and had a wonderful experience. Although heavy traffic on the second day prevented us from visiting every location, we managed to cover around 80% of the itinerary. The drivers were professional, friendly, and knowledgeable about the local attractions. They shared interesting information about each place, making us feel like we had a tour guide along for the journey! Pickups and drop-offs were convenient, with the drivers parking close to the designated points. We never had to wait or make repeated calls to find them. I highly recommend Escape Tourisms to anyone looking for a comfortable, hassle-free sightseeing experience in Munnar.</p></blockquote><figcaption>S. Acharya <span>&middot; Google review</span></figcaption></figure>
+                    <figure class="fxReviewCard" role="listitem"><span class="fxStars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><blockquote><p>Very good service. Quick service, trustworthy and the driver was helpful in guiding places.</p></blockquote><figcaption>Susan Cijo <span>&middot; Google review</span></figcaption></figure>
+                    <figure class="fxReviewCard" role="listitem"><span class="fxStars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><blockquote><p>Driver was very cooperative, punctual, informative.</p></blockquote><figcaption>Jeevan Thombare <span>&middot; Google review</span></figcaption></figure>
+                    <figure class="fxReviewCard" role="listitem"><span class="fxStars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><blockquote><p>Good taxi and good driver full safety and comfortable.</p></blockquote><figcaption>Muthu Kutty <span>&middot; Google review</span></figcaption></figure>
+                    <figure class="fxReviewCard" role="listitem"><span class="fxStars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><blockquote><p>Wonderful service.</p></blockquote><figcaption>V Lilly Sharon <span>&middot; Google review</span></figcaption></figure>
+                    <figure class="fxReviewCard" role="listitem"><span class="fxStars" role="img" aria-label="4 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span><blockquote><p>Good experience.</p></blockquote><figcaption>Anil Kumar <span>&middot; Google review</span></figcaption></figure>
+                </div>
+                <p class="fxNote">Reviews from our Google Business Profile &mdash; live and unedited. Swipe to read more.</p>
+            </div>
+        </section>
+
+        <!-- ==========================================================
+        FARE CALCULATOR — added 25 Dec 2026 (A+B+C UI/UX)
+        Plain client-side JS (/js/fare-calculator.js). Prices are
+        only those published on this site or supplied by the owner
+        on 25 Dec 2026. Unpriced combinations show a WhatsApp
+        quote prompt instead of an invented price.
+        ========================================================== -->
+        <section class="fxCalc" id="fare-calculator" aria-labelledby="fxCalcHeading">
+            <div class="fxWrap">
+                <div class="fxCalcCard">
+                    <span class="fxEyebrow">Instant fare</span>
+                    <h2 id="fxCalcHeading">Check your fare in seconds.</h2>
+                    <p class="fxLead">Pick a route and a vehicle &mdash; the price shows instantly. Fares are per vehicle.</p>
+                    <form class="fxForm" id="fxCalcForm" onsubmit="return false;">
+                        <label>Route
+                            <select id="fxRoute" name="route">
+                                <option value="sightseeing">Munnar sightseeing &mdash; per day</option>
+                                <option value="airport">Cochin Airport to Munnar</option>
+                                <option value="madurai">Munnar to Madurai</option>
+                                <option value="kodaikanal">Munnar to Kodaikanal</option>
+                                <option value="kolukkumalai">Kolukkumalai jeep safari</option>
+                                <option value="chaduranga">Chaduranga Para jeep safari</option>
+                                <option value="kerala">Kerala taxi package (5+ days)</option>
+                            </select>
+                        </label>
+                        <label id="fxTripWrap" hidden>Trip
+                            <select id="fxTrip" name="trip">
+                                <option value="oneway">One-way</option>
+                                <option value="round">Round trip</option>
+                            </select>
+                        </label>
+                        <label>Vehicle
+                            <select id="fxVehicle" name="vehicle"></select>
+                        </label>
+                    </form>
+                    <div class="fxResult" id="fxResult" aria-live="polite">
+                        <p class="fxResultHint">Select a route and vehicle to see your fare.</p>
+                    </div>
+                    <noscript><p class="fxNote">Turn on JavaScript to use the instant fare calculator, or see the <a href="/munnar-taxi-rates/">full rate card</a> &mdash; Munnar sightseeing from &#8377;2,000/day, Cochin Airport to Munnar from &#8377;4,000, Munnar to Madurai from &#8377;4,000 one-way, Munnar to Kodaikanal from &#8377;5,000 one-way.</p></noscript>
+                    <p class="fxCalcLinks"><a href="/munnar-taxi-rates/">Full rate card &rarr;</a></p>
+                </div>
+            </div>
+        </section>
 
         <!-- ==================================================
         TRENDING BANNER — Neelakurinji season
@@ -3610,6 +3685,7 @@
     <script src="/js/lazy-video.js" defer></script>
 
 <script src="/js/price-highlight.js" defer></script>
+<script src="/js/fare-calculator.js" defer></script>
 </body>
 
 </html>
