@@ -3,6 +3,7 @@
 
     <url>
         <loc>https://www.escapetourisms.com/</loc>
+        <lastmod>2026-12-25</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
@@ -68,12 +69,14 @@
 
     <url>
         <loc>https://www.escapetourisms.com/kerala-tour-packages/</loc>
+        <lastmod>2026-12-25</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
     </url>
 
     <url>
         <loc>https://www.escapetourisms.com/camping/</loc>
+        <lastmod>2026-12-25</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
     </url>
@@ -148,6 +151,7 @@
 
     <url>
         <loc>https://www.escapetourisms.com/jeep-safari/kolukkumalai/</loc>
+        <lastmod>2026-12-25</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
@@ -162,22 +166,32 @@
   <url>
     <loc>https://www.escapetourisms.com/munnar-resort-pickup-drop-taxi/</loc>
         <lastmod>2026-11-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.escapetourisms.com/munnar-bus-stand-taxi-pickup-drop/</loc>
         <lastmod>2026-11-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.escapetourisms.com/chinnakanal-taxi-service/</loc>
         <lastmod>2026-11-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.escapetourisms.com/munnar-sunrise-taxi/</loc>
         <lastmod>2026-11-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.escapetourisms.com/munnar-sunset-taxi/</loc>
         <lastmod>2026-11-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
   </url>
     <url>
         <loc>https://www.escapetourisms.com/innova-munnar-sightseeing-taxi/</loc>
@@ -474,98 +488,146 @@
   <url>
     <loc>https://www.escapetourisms.com/alleppey-to-munnar-taxi/</loc>
     <lastmod>2026-11-15</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.escapetourisms.com/munnar-taxi-for-foreign-tourists/</loc>
     <lastmod>2026-11-15</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.escapetourisms.com/munnar-travel-tips-for-international-visitors/</loc>
     <lastmod>2026-11-15</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.escapetourisms.com/thekkady-homestay/</loc>
     <lastmod>2026-11-17</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.escapetourisms.com/ben-cottage-thekkady/</loc>
     <lastmod>2026-11-17</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.escapetourisms.com/thekkady-tour-package/</loc>
     <lastmod>2026-11-17</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.escapetourisms.com/munnar-sightseeing-packages/</loc>
         <lastmod>2026-11-22</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.escapetourisms.com/munnar-early-morning-tour-package/</loc>
         <lastmod>2026-11-22</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.escapetourisms.com/kolukkumalai-sunrise-tour-package/</loc>
-        <lastmod>2026-11-22</lastmod>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.escapetourisms.com/munnar-adventure-tour-package/</loc>
         <lastmod>2026-11-22</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.escapetourisms.com/chokramudi-trek-tour-package/</loc>
         <lastmod>2026-11-22</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.escapetourisms.com/chathurangapara-sunrise-tour-package/</loc>
         <lastmod>2026-11-22</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.escapetourisms.com/eravikulam-tea-museum-lakkam-package/</loc>
         <lastmod>2026-11-22</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.escapetourisms.com/door-of-heaven-munnar/</loc>
         <lastmod>2026-11-22</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.escapetourisms.com/ertiga-munnar-sightseeing-taxi/</loc>
         <lastmod>2026-11-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.escapetourisms.com/nearest-airport-to-munnar/</loc>
         <lastmod>2026-11-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.escapetourisms.com/munnar-tour-packages/</loc>
         <lastmod>2026-11-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.escapetourisms.com/mattupetty-dam-boating-munnar/</loc>
         <lastmod>2026-11-24</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.escapetourisms.com/bodi-to-munnar-taxi-sightseeing/</loc>
         <lastmod>2026-12-06</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.escapetourisms.com/udumalpet-to-munnar-taxi-sightseeing/</loc>
         <lastmod>2026-12-06</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.escapetourisms.com/munnar-stays/</loc>
         <lastmod>2026-12-06</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.escapetourisms.com/munnar-camp-stay-sightseeing-package/</loc>
         <lastmod>2026-12-06</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.escapetourisms.com/munnar-room-stay-sightseeing-package/</loc>
         <lastmod>2026-12-06</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.escapetourisms.com/chinnakanal-stay-near-kolukkumalai/</loc>
         <lastmod>2026-12-14</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.escapetourisms.com/chinnakanal-suryanelli-sightseeing-packages/</loc>
@@ -574,3 +636,4 @@
     <priority>0.8</priority>
   </url>
 </urlset>
+
