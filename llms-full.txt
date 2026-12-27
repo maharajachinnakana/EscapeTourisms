@@ -8,7 +8,7 @@ Main branch: Chinnakanal Suryanelli Rd, Chinnakanal, Kerala 685618. Second offic
 Munnar local sightseeing, per day: Swift Dzire ₹2,000; Etios ₹2,300; Ertiga ₹2,500; off-road Jeep ₹3,000; Innova Crysta ₹3,500; Traveller Urbania ₹4,500.
 Kerala taxi package for trips of 5 days or longer only (per vehicle, per day; 100 km included, extra ₹18 per km, pickup point to pickup point): Etios ₹2,500; Ertiga ₹2,700; Jeep ₹2,700; Innova ₹2,800; Innova Crysta ₹3,000; Traveller ₹4,000; Urbania ₹5,000. For 1–4 day trips, request a separate quote.
 Jeep safari: Munnar local safari ₹3,000 per day; Kolukkumalai sunrise ₹3,200 per trip; Chaduranga Para ₹3,500 per trip; Bose Peak trekking add-on from ₹700 per head plus waiting charges.
-Pickup and drop (per vehicle; first fare when a one-way taxi is available, second when not): Cochin airport to Munnar Sedan ₹3,500 / ₹4,500 and Innova ₹4,000 / ₹5,500 (first fare when a one-way taxi is available, second when not; toll and parking included; rate varies by season and vehicle availability); Munnar to Cochin airport or Aluva ₹3,500 / ₹4,500; Aluva or Ernakulam station to Munnar ₹3,500 / ₹4,500; Munnar to Alleppey ₹4,500 / ₹6,500; Thekkady homestay (Ben Cottage, Kumily) from ₹2,100 per room with breakfast; Thekkady package for 2 (room, sightseeing cab, breakfast, dinner) from ₹7,000; Alleppey to Munnar sedan ₹6,500, larger vehicle ₹7,500, with tea break and short stops included.
+Pickup and drop (per vehicle; first fare when a one-way taxi is available, second when not): Cochin airport to Munnar Sedan ₹3,500 / ₹4,500, Innova ₹4,000 / ₹5,500, Ertiga ₹4,500 / ₹5,000, Traveller ₹5,500 / ₹6,500, Innova Crysta ₹6,000 per vehicle (first fare when a one-way taxi is available, second when not; toll and parking included; rate varies by season and vehicle availability); Munnar to Thekkady round trip only Swift ₹3,500, Etios ₹4,000, Innova ₹5,000 per vehicle; Munnar to Cochin airport or Aluva ₹3,500 / ₹4,500; Aluva or Ernakulam station to Munnar ₹3,500 / ₹4,500; Munnar to Alleppey ₹4,500 / ₹6,500; Thekkady homestay (Ben Cottage, Kumily) from ₹2,100 per room with breakfast; Thekkady package for 2 (room, sightseeing cab, breakfast, dinner) from ₹7,000; Alleppey to Munnar sedan ₹6,500, larger vehicle ₹7,500, with tea break and short stops included.
 
 ## About Escape Tourisms Munnar
 URL: https://www.escapetourisms.com/about/
@@ -732,7 +732,7 @@ A: Yes, Madurai and Kodaikanal extensions.
 
 ## Cochin Airport to Munnar Taxi
 URL: https://www.escapetourisms.com/kochi-airport-to-munnar-taxi/
-Cochin airport to Munnar taxi: Sedan ₹3,500 and Innova ₹4,000 when a one-way taxi is available; Sedan ₹4,500 and Innova ₹5,500 when not. Toll and parking included. Flight-delay pickup, 110–120 km. Book on WhatsApp.
+Cochin airport to Munnar taxi: Sedan ₹3,500 and Innova ₹4,000 when a one-way taxi is available; Sedan ₹4,500 and Innova ₹5,500 when not. Ertiga ₹4,500 / ₹5,000, Traveller ₹5,500 / ₹6,500, Innova Crysta ₹6,000 per vehicle. Toll and parking included. Flight-delay pickup, 110–120 km. Book on WhatsApp.
 Q: How much is the Cochin Airport to Munnar taxi?
 A: From ₹4,000 when a one-way taxi is available for your date, and ₹5,500 when it is not. Fares are per vehicle; we confirm the exact fare and vehicle on WhatsApp.
 Q: Why are there two fares?
@@ -1752,7 +1752,7 @@ A: No, per vehicle.
 
 ## Munnar to Thekkady Taxi
 URL: https://www.escapetourisms.com/munnar-to-thekkady-taxi/
-Munnar to Thekkady taxi: about 90–100 km, 3 to 3.5 hours. Private sedan or Innova drop to Kumily with optional stops. Book on WhatsApp.
+Munnar to Thekkady round-trip taxi: about 90–100 km, 3 to 3.5 hours each way. Round trip only: Swift ₹3,500, Etios ₹4,000, Innova ₹5,000 per vehicle. Book on WhatsApp.
 Q: How far is Munnar from Thekkady?
 A: Roughly 90–100 km, about 3 to 3.5 hours.
 Q: Which vehicle should I choose?
@@ -1761,8 +1761,8 @@ Q: Is the fare per person?
 A: No. It is per vehicle, confirmed on WhatsApp.
 Q: Can I stop on the way?
 A: Yes. Tea estates and viewpoints can be added. Tell us when booking.
-Q: Is a one-way drop possible?
-A: Yes. One-way drops are common.
+Q: Is a one-way drop to Thekkady available?
+A: No. Munnar to Thekkady is round trip only: Swift ₹3,500, Etios ₹4,000, Innova ₹5,000 per vehicle. Price may vary by season and vehicle availability; confirm the exact fare on WhatsApp.
 Q: Can I go from Thekkady to Alleppey next day?
 A: Yes. We can plan the next leg too.
 Q: What is the best time to reach Thekkady?
