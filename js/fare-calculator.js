@@ -24,10 +24,12 @@
     airport: {
       label: "Cochin Airport to Munnar",
       unit: "one-way",
-      note: "From ₹4,000 per vehicle. Price may vary by season and vehicle availability.",
+      note: "Sedan ₹3,500 and Innova ₹4,000 when a one-way taxi is available; Sedan ₹4,500 and Innova ₹5,500 when not. Toll and parking included. Rate varies by season and vehicle availability — confirm on WhatsApp.",
       vehicles: {
-        "Swift Dzire": 4000, "Etios": 4500, "Ertiga": 5000,
-        "Innova": 5500, "Innova Crysta": 6000, "Traveller": 7000
+        "Sedan (one-way taxi available)": 3500, "Innova (one-way taxi available)": 4000,
+        "Sedan (no one-way taxi)": 4500, "Innova (no one-way taxi)": 5500,
+        "Ertiga (one-way taxi available)": 4500, "Ertiga (no one-way taxi)": 5000,
+        "Traveller (one-way taxi available)": 5500, "Traveller (no one-way taxi)": 6500
       }
     },
     madurai: {
@@ -45,6 +47,12 @@
       allVehicles: ["Swift", "Etios", "Ertiga", "Innova", "Traveller"],
       oneway: { "Swift": 5000, "Etios": 5000, "Ertiga": 6500, "Innova": 6500 },
       round: { "Swift": 6000, "Etios": 6500, "Ertiga": 7000, "Innova": 7500 }
+    },
+    thekkady: {
+      label: "Munnar to Thekkady",
+      unit: "per vehicle",
+      note: "Munnar-to-Thekkady fare per vehicle. Price may vary by season and vehicle availability — confirm exact fare and one-way or round trip on WhatsApp.",
+      vehicles: { "Swift": 3500, "Etios": 4000, "Innova": 5000 }
     },
     kolukkumalai: {
       label: "Kolukkumalai jeep safari",
