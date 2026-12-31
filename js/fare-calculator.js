@@ -68,12 +68,12 @@
       vehicles: { "Off-road Jeep": 3500 }
     },
     kerala: {
-      label: "Kerala taxi package (5+ days)",
+      label: "Kerala taxi package (3/4/5 days)",
       unit: "per day",
-      note: "5 days or longer only. 100 km included each day, ₹18 per extra km. Fares are per vehicle, per day.",
+      note: "80 km/day included, service 7 AM–7 PM. 3 days from ₹6,900, 4 days from ₹9,200, 5 days from ₹11,500. Extra km: Swift ₹17, Etios ₹18, Ertiga ₹20, Innova ₹22, Crysta ₹25, Jeep Commander ₹22/km. Night service ₹500 + ₹100/hour. Fuel, toll, parking, driver bata and driver accommodation included. Price varies by season, traffic condition and vehicle availability. Traveller/Urbania: WhatsApp for exact quote.",
       vehicles: {
-        "Etios": 2500, "Ertiga": 2700, "Off-road Jeep": 2700, "Innova": 2800,
-        "Innova Crysta": 3000, "Traveller": 4000, "Traveller Urbania": 5000
+        "Swift": 2300, "Etios": 2500, "Ertiga": 2700, "Innova": 3000,
+        "Innova Crysta": 3500, "Jeep Commander": 3000
       }
     }
   };

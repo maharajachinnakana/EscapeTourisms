@@ -6,7 +6,7 @@ Main branch: Chinnakanal Suryanelli Rd, Chinnakanal, Kerala 685618. Second offic
 
 ## Core fares
 Munnar local sightseeing, per day: Swift Dzire ₹2,000; Etios ₹2,300; Ertiga ₹2,500; off-road Jeep ₹3,000; Innova Crysta ₹3,500; Traveller Urbania ₹4,500.
-Kerala taxi package for trips of 5 days or longer only (per vehicle, per day; 100 km included, extra ₹18 per km, pickup point to pickup point): Etios ₹2,500; Ertiga ₹2,700; Jeep ₹2,700; Innova ₹2,800; Innova Crysta ₹3,000; Traveller ₹4,000; Urbania ₹5,000. For 1–4 day trips, request a separate quote.
+Kerala taxi package from ₹2,300/day (Swift), 3 days from ₹6,900. Per vehicle, 80 km/day included (3 days 240 km, 4 days 320 km, 5 days 400 km), service 7 AM–7 PM. Per day: Swift ₹2,300, Etios ₹2,500, Ertiga ₹2,700, Innova ₹3,000, Innova Crysta ₹3,500, Jeep Commander ₹3,000. 3-day totals: Swift ₹6,900, Etios ₹7,500, Ertiga ₹8,100, Innova ₹9,000, Crysta ₹10,500, Jeep Commander ₹9,000. 4-day totals: Swift ₹9,200, Etios ₹10,000, Ertiga ₹10,800, Innova ₹12,000, Crysta ₹14,000, Jeep Commander ₹12,000. 5-day totals: Swift ₹11,500, Etios ₹12,500, Ertiga ₹13,500, Innova ₹15,000, Crysta ₹17,500, Jeep Commander ₹15,000. Extra km: Swift ₹17, Etios ₹18, Ertiga ₹20, Innova ₹22, Crysta ₹25, Jeep Commander ₹22 per km. Night service ₹500 + ₹100 per hour. Included: fuel, toll, parking, driver bata and driver accommodation. Price varies by season, traffic condition and vehicle availability. Traveller/Urbania package: WhatsApp for exact quote.
 Jeep safari: Munnar local safari ₹3,000 per day; Kolukkumalai sunrise ₹3,200 per trip; Chaduranga Para ₹3,500 per trip; Bose Peak trekking add-on from ₹700 per head plus waiting charges.
 Pickup and drop (per vehicle; first fare when a one-way taxi is available, second when not): Cochin airport to Munnar Sedan ₹3,500 / ₹4,500, Innova ₹4,000 / ₹5,500, Ertiga ₹4,500 / ₹5,000, Traveller ₹5,500 / ₹6,500, Innova Crysta ₹6,000 per vehicle (first fare when a one-way taxi is available, second when not; toll and parking included; rate varies by season and vehicle availability); Munnar to Thekkady round trip only Swift ₹3,500, Etios ₹4,000, Innova ₹5,000 per vehicle; Munnar to Cochin airport or Aluva ₹3,500 / ₹4,500; Aluva or Ernakulam station to Munnar ₹3,500 / ₹4,500; Munnar to Alleppey ₹4,500 / ₹6,500; Thekkady homestay (Ben Cottage, Kumily) from ₹2,100 per room with breakfast; Thekkady package for 2 (room, sightseeing cab, breakfast, dinner) from ₹7,000; Alleppey to Munnar sedan ₹6,500, larger vehicle ₹7,500, with tea break and short stops included.
 
@@ -397,7 +397,7 @@ A: Ask when you book; terms depend on the trip and season.
 Q: Can I change my plan after booking?
 A: Tell us as early as possible and we adjust where we can.
 Q: What is included in the Kerala taxi package?
-A: For trips of 5 days or longer, the package includes 100 km per day; extra kilometres are ₹18/km. The published vehicle-wise 5+ day rates are listed on the package page. Trips of 1–4 days require a separate quote. Tolls, parking and permits are quoted separately.
+A: Kerala taxi package from ₹2,300/day, 3 days from ₹6,900, 80 km/day included, fuel, toll, parking, driver bata and driver accommodation included. Night service ₹500 + ₹100/hour.
 Q: Do you provide drivers who know the hills?
 A: Yes, local drivers who know the ghat roads.
 Q: Can I get a vehicle for a large group?
@@ -497,7 +497,7 @@ URL: https://www.escapetourisms.com/
 Escape Tourisms Munnar: private taxi across Kerala, Munnar sightseeing, Kolukkumalai jeep safari, camping, airport transfers and Kerala to Tamil Nadu trips.
 - What you check | Escape Tourisms Munnar | Typical Munnar cab operator
 - Daily rates | Published on every page, per vehicle | Often shared only on request
-- Kerala package rule | 100 km per day, ₹18 per extra km, pickup point to pickup point | Terms vary; confirm before booking
+- Kerala package rule | 80 km per day, 3 days from ₹6,900, extra km ₹17–₹25 by vehicle | Price varies by season, traffic and availability
 - Services | Taxi, sightseeing, airport and station pickups, jeep safari, camping and Tamil Nadu drops | Often taxi only or jeep only
 - Local bases | Munnar, Devikulam and Chinnakanal | Usually one location
 - Availability | Taxi 7 AM–7 PM · Support 24 hours · Extra hours on request, extra charges apply | Varies
@@ -696,21 +696,21 @@ A: Optional activities, tickets and food are separate unless confirmed.
 
 ## Kerala Taxi Package,
                     
-                    from ₹2,500/day — 5+ Day Trips Only.
+                    from ₹2,300/day — 3 days from ₹6,900.
 URL: https://www.escapetourisms.com/kerala-taxi-package/
-Kerala taxi packages for trips of 5 days or longer, starting from ₹2,500 per vehicle per day. 100 km per day included; extra distance ₹18/km. Shorter trips need a separate quote.
+Kerala taxi package from ₹2,300/day (Swift), 3 days from ₹6,900. Per vehicle, 80 km/day included (3 days 240 km, 4 days 320 km, 5 days 400 km), service 7 AM–7 PM. Per day: Swift ₹2,300, Etios ₹2,500, Ertiga ₹2,700, Innova ₹3,000, Innova Crysta ₹3,500, Jeep Commander ₹3,000. 3-day totals: Swift ₹6,900, Etios ₹7,500, Ertiga ₹8,100, Innova ₹9,000, Crysta ₹10,500, Jeep Commander ₹9,000. 4-day totals: Swift ₹9,200, Etios ₹10,000, Ertiga ₹10,800, Innova ₹12,000, Crysta ₹14,000, Jeep Commander ₹12,000. 5-day totals: Swift ₹11,500, Etios ₹12,500, Ertiga ₹13,500, Innova ₹15,000, Crysta ₹17,500, Jeep Commander ₹15,000. Extra km: Swift ₹17, Etios ₹18, Ertiga ₹20, Innova ₹22, Crysta ₹25, Jeep Commander ₹22 per km. Night service ₹500 + ₹100 per hour. Included: fuel, toll, parking, driver bata and driver accommodation. Price varies by season, traffic condition and vehicle availability. Traveller/Urbania package: WhatsApp for exact quote.
 Q: How is the Kerala taxi package rate calculated?
-A: Published per-day Kerala taxi package rates apply only to trips of 5 days or longer. Each day includes 100 km, calculated pickup point to pickup point; extra distance is ₹18/km. For 1–4 day trips, request a separate quote.
+A: Kerala taxi package from ₹2,300/day (Swift), 3 days from ₹6,900. Per vehicle, 80 km/day included (3 days 240 km, 4 days 320 km, 5 days 400 km), service 7 AM–7 PM. Per day: Swift ₹2,300, Etios ₹2,500, Ertiga ₹2,700, Innova ₹3,000, Innova Crysta ₹3,500, Jeep Commander ₹3,000. 3-day totals: Swift ₹6,900, Etios ₹7,500, Ertiga ₹8,100, Innova ₹9,000, Crysta ₹10,500, Jeep Commander ₹9,000. 4-day totals: Swift ₹9,200, Etios ₹10,000, Ertiga ₹10,800, Innova ₹12,000, Crysta ₹14,000, Jeep Commander ₹12,000. 5-day totals: Swift ₹11,500, Etios ₹12,500, Ertiga ₹13,500, Innova ₹15,000, Crysta ₹17,500, Jeep Commander ₹15,000. Extra km: Swift ₹17, Etios ₹18, Ertiga ₹20, Innova ₹22, Crysta ₹25, Jeep Commander ₹22 per km. Night service ₹500 + ₹100 per hour. Included: fuel, toll, parking, driver bata and driver accommodation. Price varies by season, traffic condition and vehicle availability. Traveller/Urbania package: WhatsApp for exact quote.
 Q: What is included in the per day Kerala taxi package price?
-A: The per day price includes the vehicle, driver and fuel for up to 100 km. Toll, parking, entry tickets and the driver's food and stay for multi-day trips are usually extra.
+A: Included: fuel, toll, parking, driver bata and driver accommodation, 80 km/day, service 7 AM–7 PM. Night service ₹500 + ₹100/hour.
 Q: Can I book a Kerala taxi package for multiple days?
-A: The published vehicle-wise rates apply only to trips of 5 days or longer. For 1–4 day trips, request a separate quote; those trips do not use this 5+ day rate card.
-Q: What happens if I travel more than 100 km in a day?
-A: Any distance beyond the 100 km daily limit is charged at ₹18 per km, calculated at the end of the trip based on the vehicle's odometer reading.
-Q: What does the 100 km per day include?
-A: Each package day includes up to 100 km, counted pickup point to pickup point, with the vehicle, driver and fuel. Extra kilometres are ₹18 per km.
+A: Published totals cover 3, 4 and 5 day trips from ₹6,900. For other durations, WhatsApp for an exact quote.
+Q: What happens if I travel more than 80 km in a day?
+A: Extra km: Swift ₹17, Etios ₹18, Ertiga ₹20, Innova ₹22, Crysta ₹25, Jeep Commander ₹22 per km.
+Q: What does the 80 km per day include?
+A: Each package day includes 80 km (3 days 240 km, 4 days 320 km, 5 days 400 km) with fuel, toll, parking, driver bata and driver accommodation included.
 Q: How are extra kilometres counted?
-A: Distance beyond 100 km for the day is charged at ₹18 per km. We confirm the estimate on WhatsApp before the trip.
+A: Distance beyond 80 km/day is charged at the vehicle extra-km rate (₹17–₹25/km). We confirm the estimate on WhatsApp before the trip.
 Q: Is the package fare per person?
 A: No. Fares are per vehicle, so the whole group shares one fare.
 
@@ -961,7 +961,7 @@ A: Applicable tolls on local sightseeing are included.
 Q: Can I keep the car overnight?
 A: Ask on WhatsApp.
 Q: Is there a km limit?
-A: Packages: 100 km per day.
+A: Kerala taxi package: 80 km per day, from ₹2,300/day, 3 days from ₹6,900.
 Q: How do I book?
 A: WhatsApp or call.
 - Vehicle | Seats | Pick it when
